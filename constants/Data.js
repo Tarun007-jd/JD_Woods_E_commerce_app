@@ -1,0 +1,327 @@
+import sofa1 from '../assets/sofa1.png';
+import sofa2 from '../assets/sofa2.png';
+import sofa3 from '../assets/sofa3.png';
+import sofa4 from '../assets/sofa4.png';
+import table1 from '../assets/table1.png';
+import table2 from '../assets/table2.png';
+import table3 from '../assets/table3.png';
+
+// ─── CATEGORIES ───────────────────────────────────────────────
+export const categories = [
+  { id: '1', name: 'Tables', icon: 'table-restaurant' },
+  { id: '2', name: 'Chairs', icon: 'chair' },
+  { id: '3', name: 'Dining', icon: 'restaurant' },
+  { id: '4', name: 'Storage', icon: 'storage' },
+  { id: '5', name: 'Lighting', icon: 'light' },
+  { id: '6', name: 'Plants', icon: 'local-florist' },
+  { id: '7', name: 'Mirrors', icon: 'auto-awesome' },
+  { id: '8', name: 'Stools', icon: 'event-seat' },
+];
+
+// ─── FULL PRODUCT CATALOG ─────────────────────────────────────
+export const allProducts = [
+  {
+    id: '1',
+    name: 'Dining Table & Chairs Set',
+    price: 240,
+    originalPrice: 320,
+    rating: 4.5,
+    reviewCount: 186,
+    image: table1,
+    category: 'Tables',
+    liked: false,
+    colors: [
+      { name: 'Walnut', color: '#5C3A21' },
+      { name: 'Oak', color: '#C9A84C' },
+      { name: 'Ebony', color: '#1C1C1C' },
+    ],
+    sizes: ['4 Seater', '6 Seater', '8 Seater'],
+    materials: ['Solid Wood', 'MDF', 'Teak'],
+    description: 'Transform your dining experience with this exquisite solid wood dining set. Handcrafted by master artisans, each piece showcases premium grain patterns and flawless joinery. The ergonomic chairs provide exceptional comfort for long dinner conversations, while the robust table withstands years of family gatherings.',
+  },
+  {
+    id: '2',
+    name: 'Modern Emerald Armchair',
+    price: 89,
+    originalPrice: 120,
+    rating: 4.2,
+    reviewCount: 94,
+    image: sofa1,
+    category: 'Chairs',
+    liked: true,
+    colors: [
+      { name: 'Emerald', color: '#2E7D32' },
+      { name: 'Navy', color: '#1A237E' },
+      { name: 'Burgundy', color: '#880E4F' },
+      { name: 'Charcoal', color: '#37474F' },
+    ],
+    sizes: ['Standard', 'Oversized'],
+    materials: ['Velvet', 'Linen', 'Leather'],
+    description: 'Sink into luxury with our Modern Emerald Armchair. The deep emerald velvet upholstery paired with gold-finished legs creates a statement piece that elevates any living space. Memory foam cushioning ensures cloud-like comfort while maintaining its sculptural silhouette.',
+  },
+  {
+    id: '3',
+    name: 'Premium Beige Sofa',
+    price: 520,
+    originalPrice: 680,
+    rating: 4.8,
+    reviewCount: 324,
+    image: sofa4,
+    category: 'Chairs',
+    liked: false,
+    colors: [
+      { name: 'Beige', color: '#F5E6B8' },
+      { name: 'Pearl', color: '#E8E0D0' },
+      { name: 'Slate', color: '#708090' },
+      { name: 'Midnight', color: '#191970' },
+    ],
+    sizes: ['2 Seater', '3 Seater', '4 Seater'],
+    materials: ['Suede', 'Leather', 'Fabric', 'Velvet'],
+    description: 'Elevate your living space with this stunning Premium Beige Sofa. Crafted with attention to detail, featuring premium cushioning and expert craftsmanship that guarantees long-lasting comfort and style. The neutral beige tone complements any décor style, from contemporary to traditional.',
+  },
+  {
+    id: '4',
+    name: 'Scandinavian Side Table',
+    price: 65,
+    originalPrice: 85,
+    rating: 4.6,
+    reviewCount: 152,
+    image: table2,
+    category: 'Tables',
+    liked: false,
+    colors: [
+      { name: 'Natural', color: '#DEB887' },
+      { name: 'White', color: '#FAFAFA' },
+      { name: 'Black', color: '#212121' },
+    ],
+    sizes: ['Small', 'Medium', 'Large'],
+    materials: ['Pine', 'Bamboo', 'Oak'],
+    description: 'Minimalist Scandinavian design meets functional elegance. This side table features clean lines, a smooth finish, and sturdy tapered legs. Perfect as a bedside companion, living room accent, or hallway statement piece.',
+  },
+  {
+    id: '5',
+    name: 'Rustic Farmhouse Table',
+    price: 180,
+    originalPrice: 240,
+    rating: 4.7,
+    reviewCount: 210,
+    image: table3,
+    category: 'Tables',
+    liked: false,
+    colors: [
+      { name: 'Rustic Brown', color: '#8B4513' },
+      { name: 'Distressed White', color: '#F5F5DC' },
+      { name: 'Grey Wash', color: '#9E9E9E' },
+    ],
+    sizes: ['4 Seater', '6 Seater'],
+    materials: ['Reclaimed Wood', 'Solid Pine', 'Oak'],
+    description: 'Bring warmth and character to your home with this Rustic Farmhouse Table. Crafted from reclaimed timber, each table tells a unique story through its natural imperfections and rich patina. Seats the whole family with room to spare.',
+  },
+  {
+    id: '6',
+    name: 'Luxe Velvet Lounger',
+    price: 340,
+    originalPrice: 450,
+    rating: 4.9,
+    reviewCount: 88,
+    image: sofa2,
+    category: 'Chairs',
+    liked: true,
+    colors: [
+      { name: 'Royal Blue', color: '#1565C0' },
+      { name: 'Blush Pink', color: '#F48FB1' },
+      { name: 'Forest', color: '#2E7D32' },
+      { name: 'Gold', color: '#C9A84C' },
+    ],
+    sizes: ['Single', 'Double'],
+    materials: ['Velvet', 'Silk Blend', 'Premium Cotton'],
+    description: 'The epitome of modern luxury. This velvet lounger features a sweeping curved design that invites you to relax in style. Premium padding distributes weight evenly, while the gold-tipped legs add a touch of opulence.',
+  },
+  {
+    id: '7',
+    name: 'Industrial Bookshelf',
+    price: 155,
+    originalPrice: 200,
+    rating: 4.3,
+    reviewCount: 67,
+    image: table1,
+    category: 'Storage',
+    liked: false,
+    colors: [
+      { name: 'Iron Black', color: '#1C1C1C' },
+      { name: 'Copper', color: '#B87333' },
+    ],
+    sizes: ['3 Tier', '5 Tier', '7 Tier'],
+    materials: ['Metal & Wood', 'All Metal', 'Metal & Glass'],
+    description: 'Showcase your books and treasures with this Industrial Bookshelf. The raw steel frame paired with warm wood shelves creates the perfect industrial-chic aesthetic. Open design keeps your space feeling airy.',
+  },
+  {
+    id: '8',
+    name: 'Bohemian Floor Cushion',
+    price: 45,
+    originalPrice: 60,
+    rating: 4.4,
+    reviewCount: 203,
+    image: sofa3,
+    category: 'Chairs',
+    liked: false,
+    colors: [
+      { name: 'Terracotta', color: '#E07547' },
+      { name: 'Indigo', color: '#3F51B5' },
+      { name: 'Mustard', color: '#F9A825' },
+      { name: 'Olive', color: '#689F38' },
+    ],
+    sizes: ['Standard', 'Large', 'Extra Large'],
+    materials: ['Cotton', 'Jute', 'Kilim Weave'],
+    description: 'Add a splash of bohemian flair with these handwoven floor cushions. Each piece is crafted by skilled artisans using traditional techniques, resulting in vibrant patterns and exceptional durability.',
+  },
+  {
+    id: '9',
+    name: 'Art Deco Console',
+    price: 275,
+    originalPrice: 350,
+    rating: 4.7,
+    reviewCount: 45,
+    image: table3,
+    category: 'Tables',
+    liked: false,
+    colors: [
+      { name: 'Gold & Black', color: '#C9A84C' },
+      { name: 'Silver & White', color: '#C0C0C0' },
+    ],
+    sizes: ['Standard', 'Extended'],
+    materials: ['Marble Top', 'Glass Top', 'Wood Top'],
+    description: 'Channel the glamour of the roaring twenties with this Art Deco Console. Geometric gold detailing frames a stunning marble top, creating a centerpiece that demands attention in any entryway or living room.',
+  },
+  {
+    id: '10',
+    name: 'Minimalist Desk Chair',
+    price: 120,
+    originalPrice: 160,
+    rating: 4.5,
+    reviewCount: 178,
+    image: sofa1,
+    category: 'Chairs',
+    liked: false,
+    colors: [
+      { name: 'Arctic White', color: '#FAFAFA' },
+      { name: 'Storm Grey', color: '#616161' },
+      { name: 'Ocean Blue', color: '#0288D1' },
+    ],
+    sizes: ['Standard', 'Tall'],
+    materials: ['Mesh', 'Fabric', 'Leather'],
+    description: 'Work in comfort without sacrificing style. This Minimalist Desk Chair features ergonomic lumbar support, adjustable height, and breathable mesh backing. Clean lines make it perfect for any modern workspace.',
+  },
+  {
+    id: '11',
+    name: 'Vintage Coffee Table',
+    price: 95,
+    originalPrice: 130,
+    rating: 4.6,
+    reviewCount: 134,
+    image: table2,
+    category: 'Tables',
+    liked: false,
+    colors: [
+      { name: 'Antique Brown', color: '#6D4C41' },
+      { name: 'Weathered Grey', color: '#9E9E9E' },
+    ],
+    sizes: ['Round', 'Oval', 'Rectangle'],
+    materials: ['Mango Wood', 'Teak', 'Pine'],
+    description: 'This Vintage Coffee Table blends old-world charm with modern function. The distressed finish and turned legs evoke a sense of timeless elegance, while the spacious top provides ample room for your morning coffee ritual.',
+  },
+  {
+    id: '12',
+    name: 'Cloud Comfort Recliner',
+    price: 450,
+    originalPrice: 599,
+    rating: 4.9,
+    reviewCount: 267,
+    image: sofa2,
+    category: 'Chairs',
+    liked: true,
+    colors: [
+      { name: 'Cream', color: '#FFFDD0' },
+      { name: 'Chocolate', color: '#3E2723' },
+      { name: 'Steel', color: '#607D8B' },
+    ],
+    sizes: ['Standard', 'XL'],
+    materials: ['Top Grain Leather', 'Premium Fabric', 'Vegan Leather'],
+    description: 'The ultimate in relaxation engineering. The Cloud Comfort Recliner features a multi-position mechanism, heated seat option, and USB charging ports. Sink into layers of high-density foam and never want to get up.',
+  },
+];
+
+// ─── TRENDING ITEMS (subset) ──────────────────────────────────
+export const trendingItems = allProducts.filter(p => 
+  ['3', '6', '12', '1', '9', '8'].includes(p.id)
+);
+
+// ─── OFFICIAL PARTNERS ────────────────────────────────────────
+export const partners = [
+  { id: '1', name: 'Wood Land', color: '#2E7D32', initials: 'WL' },
+  { id: '2', name: 'Home Luxe', color: '#C9A84C', initials: 'HL' },
+  { id: '3', name: 'Nordic Co.', color: '#1565C0', initials: 'NC' },
+  { id: '4', name: 'Artisan', color: '#880E4F', initials: 'AR' },
+  { id: '5', name: 'Terra', color: '#E07547', initials: 'TR' },
+  { id: '6', name: 'Zenith', color: '#37474F', initials: 'ZN' },
+];
+
+// ─── INSPIRATION ITEMS ───────────────────────────────────────
+export const inspirationItems = [
+  {
+    id: '1',
+    title: 'Farmhouse Living',
+    subtitle: '300+ Items',
+    image: sofa2,
+  },
+  {
+    id: '2',
+    title: 'Modern Office',
+    subtitle: '240+ Items',
+    image: table1,
+  },
+  {
+    id: '3',
+    title: 'Cozy Corners',
+    subtitle: 'From $45',
+    rating: 4.8,
+    image: sofa3,
+  },
+  {
+    id: '4',
+    title: 'Scandinavian Style',
+    subtitle: 'From $50',
+    rating: 4.5,
+    image: table2,
+  },
+  {
+    id: '5',
+    title: 'Luxury Suite',
+    subtitle: 'From $340',
+    rating: 4.9,
+    image: sofa4,
+  },
+  {
+    id: '6',
+    title: 'Rustic Charm',
+    subtitle: 'From $95',
+    rating: 4.6,
+    image: table3,
+  },
+];
+
+// ─── PROMO BANNERS ────────────────────────────────────────────
+export const promoBanners = [
+  {
+    id: '1',
+    title: 'Spring Collection',
+    subtitle: 'Up to 40% Off',
+    gradient: ['#C9A84C', '#9A7B2F'],
+  },
+  {
+    id: '2',
+    title: 'Free Delivery',
+    subtitle: 'On orders over $200',
+    gradient: ['#2E7D32', '#1B5E20'],
+  },
+];
